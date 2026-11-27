@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nasıl çalışır? | PatronMobil</title>
+  <meta name="description" content="PatronMobil'e dört adımda başlayın. Tanıtım videosu, karşılaştırma tablosu ve sık sorulan sorular.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+      <button class="menu-ac" type="button" aria-expanded="false" aria-controls="ana-menu"><span></span><span class="gizli">Menüyü aç</span></button>
+      <nav aria-label="Ana menü">
+        <ul class="menu" id="ana-menu">
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="nasil-calisir.html" aria-current="page">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <a class="dugme dugme-koyu" href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt olun</a>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basi">
+      <div class="kap">
+        <h1>Nasıl çalışır?</h1>
+        <p>Kayıttan ilk gün sonu raporuna kadar dört adım var. Aşağıda kısa tanıtım videosunu ve sık sorulan soruları bulabilirsiniz.</p>
+        <ul class="sayfa-ici" aria-label="Bu sayfadaki bölümler">
+          <li><a href="#adimlar">Dört adım</a></li>
+          <li><a href="#tanitim">Tanıtım videosu</a></li>
+          <li><a href="#karsilastirma">Defter ve Excel'den farkı</a></li>
+          <li><a href="#sss">Sık sorulan sorular</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bolum" id="adimlar">
+      <div class="kap">
+        <div class="giris-metni">
+          <h2>Dört adımda başlayın</h2>
+        </div>
+        <ol class="adimlar">
+          <li>
+            <h3>Ücretsiz kayıt olun</h3>
+            <p>patronmobil.net.tr üzerinden hesabınızı açın. Kayıt ücretsizdir.</p>
+          </li>
+          <li>
+            <h3>İşletmenizi tanımlayın</h3>
+            <p>Kullandığınız ödeme tiplerini ve gider kategorilerini seçin, gerekirse kendi kategorinizi ekleyin.</p>
+          </li>
+          <li>
+            <h3>Gün içinde kayıt girin</h3>
+            <p>Satışları ödeme tipiyle, giderleri kategorisiyle girin. Veresiye satışlar ilgili cari hesaba işlenir.</p>
+          </li>
+          <li>
+            <h3>Raporu okuyun</h3>
+            <p>Panel ciroyu, gideri ve net kasayı kendisi hesaplar. Limiti aşan cari varsa uyarı çıkar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bolum bolum-beyaz">
+      <div class="kap video-alan" id="tanitim">
+        <video controls preload="metadata" playsinline poster="video/tanitim-kapak.jpg" width="1280" height="720">
+          <source src="video/tanitim.mp4" type="video/mp4">
+          Tarayıcınız video öğesini desteklemiyor. <a href="video/tanitim.mp4">Videoyu indirin.</a>
+        </video>
+        <div class="metin">
+          <h2>Tanıtım videosu</h2>
+          <span class="sure">18 saniye</span>
+          <p>Panel, telefon görünümü, giderler ve cari hesaplar ekranlarını sırayla gösteriyor. Videoda hafif bir arka plan müziği var.</p>
+          <a class="dugme dugme-koyu" href="ozellikler.html">Ekranları tek tek inceleyin</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="karsilastirma">
+      <div class="kap">
+        <div class="giris-metni">
+          <h2>Defter ve Excel'den farkı</h2>
+          <p>Gün sonunu defterle ya da bir Excel dosyasıyla kapatan bir kafe için aynı işlerin PatronMobil'de nasıl yapıldığını yan yana koyduk.</p>
+        </div>
+        <div class="tablo-kutu">
+          <table class="tablo">
+            <caption class="gizli">Defter ve Excel ile PatronMobil karşılaştırması</caption>
+            <thead>
+              <tr>
+                <th scope="col">İş</th>
+                <th scope="col">Defter ya da Excel</th>
+                <th scope="col" class="vurgu">PatronMobil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Gün sonu kasa</th>
+                <td>Satışlar elle toplanır, hata payı yüksektir</td>
+                <td class="vurgu">Gün içi kayıtlardan kendiliğinden hesaplanır</td>
+              </tr>
+              <tr>
+                <th scope="row">Ödeme tipi dağılımı</th>
+                <td>Her tip ayrı ayrı hesaplanır</td>
+                <td class="vurgu">Grafikle hazır gelir</td>
+              </tr>
+              <tr>
+                <th scope="row">Gider kategorileri</th>
+                <td>Sütunlar sabittir, sonradan değiştirmek zordur</td>
+                <td class="vurgu">Kendi kategorinizi istediğiniz an eklersiniz</td>
+              </tr>
+              <tr>
+                <th scope="row">Cari risk takibi</th>
+                <td>Hatırlamaya bağlıdır</td>
+                <td class="vurgu">Limit aşılınca panelde uyarı çıkar</td>
+              </tr>
+              <tr>
+                <th scope="row">Erişim</th>
+                <td>Defterin olduğu yere bağlısınız</td>
+                <td class="vurgu">Telefon, tablet ve bilgisayardan</td>
+              </tr>
+              <tr>
+                <th scope="row">Arama</th>
+                <td>Sayfa sayfa bakılır</td>
+                <td class="vurgu">Tüm modüllerde tek kutudan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum bolum-nane" id="sss">
+      <div class="kap">
+        <div class="giris-metni">
+          <h2>Sık sorulan sorular</h2>
+        </div>
+        <div class="sss">
+          <details>
+            <summary>Kayıt ücretli mi?</summary>
+            <p>Hayır. patronmobil.net.tr üzerinden ücretsiz kayıt olabilirsiniz.</p>
+          </details>
+          <details>
+            <summary>Telefondan kullanabilir miyim?</summary>
+            <p>Evet. PatronMobil tarayıcıdan açılır ve ekran telefona göre düzenlenir. Bilgisayarda gördüğünüz verinin aynısını telefonda da görürsünüz.</p>
+          </details>
+          <details>
+            <summary>Hangi ödeme tiplerini ayrı izleyebilirim?</summary>
+            <p>Nakit, kredi kartı ve yemek kartı gibi ödeme tiplerini ayrı ayrı izlersiniz. Panelde her birinin cirodaki payı grafikle gösterilir.</p>
+          </details>
+          <details>
+            <summary>Kendi gider kategorimi ekleyebilir miyim?</summary>
+            <p>Evet. Hazır kategorilerin yanına işletmenize özel kategori açabilirsiniz. Raporlarda ayrı bir satır olarak görünür.</p>
+          </details>
+          <details>
+            <summary>Cari hesaplarda iskonto tanımlanabiliyor mu?</summary>
+            <p>Evet. Her cari hesaba ayrı iskonto oranı verebilirsiniz. O ay yapılan toplam indirim hesap detayında görünür.</p>
+          </details>
+          <details>
+            <summary>Verilerime başka bir cihazdan ulaşabilir miyim?</summary>
+            <p>Veriler bulutta tutulur. Hesabınızla giriş yaptığınız her cihazdan aynı kayıtlara ulaşırsınız.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap">
+      <div>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+        <p>Kafeler ve küçük işletmeler için gelir, gider, kasa ve cari hesap takibi.</p>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="nasil-calisir.html">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PatronMobil</h2>
+        <ul>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">patronmobil.net.tr</a></li>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt</a></li>
+          <li><a href="iletisim.html">Bize yazın</a></li>
+        </ul>
+      </div>
+      <div class="son">
+        <span>© <span data-yil>2026</span> PatronMobil. Tüm hakları saklıdır.</span>
+        <span>Web Programlama II vize projesi, Salih Mert Anarol</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

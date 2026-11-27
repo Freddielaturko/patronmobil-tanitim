@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PatronMobil | Kafeniz için gelir, gider ve kasa takibi</title>
+  <meta name="description" content="Kafenizin günlük gelir, gider ve kasa raporlarını tek ekrandan yönetin.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+      <button class="menu-ac" type="button" aria-expanded="false" aria-controls="ana-menu"><span></span><span class="gizli">Menüyü aç</span></button>
+      <nav aria-label="Ana menü">
+        <ul class="menu" id="ana-menu">
+          <li><a href="index.html" aria-current="page">Anasayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="nasil-calisir.html">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <a class="dugme dugme-koyu" href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt olun</a>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kahraman">
+      <div class="kap">
+        <div>
+          <h1>İşletmenizin patronu artık siz olun.</h1>
+          <p>Kafenizin günlük gelir, gider ve kasa raporlarını tek ekrandan takip edin. Gün bitmeden kasada ne olduğunu bilin.</p>
+          <div class="dugmeler">
+            <a class="dugme dugme-ana" href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt olun</a>
+            <a class="dugme dugme-cizgi" href="nasil-calisir.html#tanitim">Tanıtımı izleyin</a>
+          </div>
+        </div>
+
+        <!-- Gün sonu raporunu bir yazar kasa fişi gibi gösteriyorum, sayfa açılınca yazıcıdan çıkıyor -->
+        <div class="yazici" aria-label="Örnek gün sonu raporu" role="img">
+          <div class="yazici-agiz"></div>
+          <div class="fis-pencere">
+            <div class="fis" aria-hidden="true">
+              <div class="ortala baslik">PATRONMOBİL</div>
+              <div class="ortala">GÜN SONU RAPORU</div>
+              <div class="ortala">27.11.2026 CUMA 23:04</div>
+              <hr>
+              <div class="satir"><span>Nakit</span><span>4.250,00</span></div>
+              <div class="satir"><span>Kredi kartı</span><span>7.880,00</span></div>
+              <div class="satir"><span>Yemek kartı</span><span>1.340,00</span></div>
+              <hr>
+              <div class="satir kalin"><span>TOPLAM CİRO</span><span>13.470,00</span></div>
+              <div class="satir"><span>Gider</span><span>-2.115,00</span></div>
+              <hr class="cift">
+              <div class="satir kalin buyuk"><span>NET KASA</span><span>11.355,00</span></div>
+              <hr>
+              <div class="not">Limiti aşan cari: 2 hesap</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kap vitrin">
+      <figure class="ekran">
+        <div class="ekran-cubuk"><span class="adres">patronmobil.net.tr/panel</span></div>
+        <img src="img/panel.png" width="1440" height="900" alt="PatronMobil panel ekranı: günlük ciro, gider, net kasa ve açık cari bakiye kutuları, ödeme tipine göre halka grafik, son 7 günün ciro grafiği ve son işlemler listesi.">
+        <figcaption>Panel ekranı. Üstteki filtreyle bugün, bu hafta ve bu ay arasında geçiş yapılır.</figcaption>
+      </figure>
+    </div>
+
+    <section class="bolum">
+      <div class="kap sorular">
+        <div>
+          <h2>Patronun her gün sorduğu üç soru</h2>
+          <p class="aciklama">PatronMobil bu üç sorunun cevabını defter karıştırmadan, tek ekranda verir.</p>
+        </div>
+        <ul>
+          <li>
+            <h3>Bugün kasada ne var?</h3>
+            <div>
+              <p>Günlük kasa raporu tek tıkla açılır. Ciro, gider ve net kasa gün içinde girdiğiniz kayıtlardan hesaplanır.</p>
+              <a href="ozellikler.html#kasa">Kasa raporuna bakın</a>
+            </div>
+          </li>
+          <li>
+            <h3>Para hangi yoldan geliyor?</h3>
+            <div>
+              <p>Nakit, kredi kartı ve yemek kartı ayrı ayrı izlenir. Hangi ödeme tipinin ağır bastığı grafikte görünür.</p>
+              <a href="ozellikler.html#odeme">Ödeme tipi analizine bakın</a>
+            </div>
+          </li>
+          <li>
+            <h3>Kimden alacağım riskli?</h3>
+            <div>
+              <p>Cari hesaplara limit tanımlarsınız. Limiti aşan hesap panelde uyarı olarak çıkar.</p>
+              <a href="ozellikler.html#cari">Cari hesaplara bakın</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bolum bolum-nane">
+      <div class="kap cep">
+        <img src="img/mobil.png" width="510" height="960" alt="Telefon ekranında PatronMobil: günün net kasası, ödeme tiplerine göre dağılım, cari uyarısı ve son işlemler.">
+        <div>
+          <h2>Kasa cebinizde</h2>
+          <p class="aciklama">Kafede olmadığınız günlerde raporu telefondan açarsınız. Ekran telefona göre düzenlenir, bilgisayardaki panelle aynı veriyi gösterir.</p>
+          <ul>
+            <li>Günün net kasası en üstte</li>
+            <li>Ödeme tiplerine göre dağılım</li>
+            <li>Son işlemler ve cari uyarıları</li>
+          </ul>
+          <a class="dugme dugme-koyu" href="ozellikler.html">Özellikleri inceleyin</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kap">
+        <div class="izle">
+          <div>
+            <h2>18 saniyede PatronMobil</h2>
+            <p>Panelden cari hesaplara kadar ana ekranları kısa bir videoda topladık. Kurulum adımları da aynı sayfada.</p>
+            <a class="dugme dugme-ana" href="nasil-calisir.html#tanitim">Videoyu izleyin</a>
+          </div>
+          <a class="kapak" href="nasil-calisir.html#tanitim">
+            <img src="video/tanitim-onizleme.jpg" width="1280" height="720" alt="Tanıtım videosundan bir kare: Gün bitmeden kasanızı görün.">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap">
+      <div>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+        <p>Kafeler ve küçük işletmeler için gelir, gider, kasa ve cari hesap takibi.</p>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="nasil-calisir.html">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PatronMobil</h2>
+        <ul>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">patronmobil.net.tr</a></li>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt</a></li>
+          <li><a href="iletisim.html">Bize yazın</a></li>
+        </ul>
+      </div>
+      <div class="son">
+        <span>© <span data-yil>2026</span> PatronMobil. Tüm hakları saklıdır.</span>
+        <span>Web Programlama II vize projesi, Salih Mert Anarol</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

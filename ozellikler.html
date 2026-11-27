@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Özellikler | PatronMobil</title>
+  <meta name="description" content="PatronMobil kasa raporu, ödeme tipi analizi, gider takibi, cari hesaplar ve arama özellikleri.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+      <button class="menu-ac" type="button" aria-expanded="false" aria-controls="ana-menu"><span></span><span class="gizli">Menüyü aç</span></button>
+      <nav aria-label="Ana menü">
+        <ul class="menu" id="ana-menu">
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="ozellikler.html" aria-current="page">Özellikler</a></li>
+          <li><a href="nasil-calisir.html">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <a class="dugme dugme-koyu" href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt olun</a>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basi">
+      <div class="kap">
+        <h1>Özellikler</h1>
+        <p>Her modül kafede her gün sorulan bir soruya cevap verir. Aşağıda ekranları ve ne işe yaradıklarını görebilirsiniz.</p>
+        <ul class="sayfa-ici" aria-label="Bu sayfadaki bölümler">
+          <li><a href="#kasa">Kasa raporu</a></li>
+          <li><a href="#odeme">Ödeme tipi analizi</a></li>
+          <li><a href="#gider">Gider takibi</a></li>
+          <li><a href="#cari">Cari hesaplar</a></li>
+          <li><a href="#arama">Arama</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="bolum">
+      <div class="kap">
+
+        <section class="ozellik" id="kasa">
+          <div class="metin">
+            <h2>Günlük kasa raporu</h2>
+            <p>Gün içinde girdiğiniz satış ve giderlerden ciro, gider ve net kasa hesaplanır. Gün sonunu beklemeden kasada ne olduğunu görürsünüz.</p>
+            <ul>
+              <li>Ciro, gider, net kasa ve açık cari bakiye tek satırda</li>
+              <li>Bugün, bu hafta ve bu ay filtresi</li>
+              <li>Düne göre değişim ve son 7 günün grafiği</li>
+            </ul>
+          </div>
+          <figure class="ekran">
+            <div class="ekran-cubuk"><span class="adres">patronmobil.net.tr/panel</span></div>
+            <img src="img/panel.png" width="1440" height="900" loading="lazy" alt="Panel ekranı: günlük ciro 13.470 TL, gider 2.115 TL, net kasa 11.355 TL ve açık cari bakiye 18.940 TL.">
+          </figure>
+        </section>
+
+        <section class="ozellik ters" id="odeme">
+          <div class="metin">
+            <h2>Ödeme tipine göre analiz</h2>
+            <p>Ciro nakit, kredi kartı, yemek kartı ve havale olarak ayrılır. Hangi ödeme tipinin ağır bastığını, ortalama fişin hangisinde yüksek olduğunu görürsünüz.</p>
+            <p>Tablodaki başlıklara tıklayarak sıralamayı değiştirebilirsiniz.</p>
+          </div>
+          <div class="tablo-kutu">
+            <table class="tablo" data-siralanabilir>
+              <caption>Bu hafta ödeme tipleri<small>21–27 Kasım 2026, örnek veri</small></caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-tur="metin">Ödeme tipi</th>
+                  <th scope="col" class="sayi" data-tur="sayi">İşlem</th>
+                  <th scope="col" class="sayi" data-tur="sayi">Tutar</th>
+                  <th scope="col" class="sayi" data-tur="sayi">Pay</th>
+                  <th scope="col" class="sayi" data-tur="sayi">Ortalama fiş</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Kredi kartı</th>
+                  <td class="sayi" data-deger="412">412</td>
+                  <td class="sayi" data-deger="54680">₺54.680</td>
+                  <td class="sayi" data-deger="58.0">%58,0</td>
+                  <td class="sayi" data-deger="132.72">₺132,72</td>
+                </tr>
+                <tr>
+                  <th scope="row">Nakit</th>
+                  <td class="sayi" data-deger="268">268</td>
+                  <td class="sayi" data-deger="28910">₺28.910</td>
+                  <td class="sayi" data-deger="30.7">%30,7</td>
+                  <td class="sayi" data-deger="107.87">₺107,87</td>
+                </tr>
+                <tr>
+                  <th scope="row">Yemek kartı</th>
+                  <td class="sayi" data-deger="74">74</td>
+                  <td class="sayi" data-deger="8240">₺8.240</td>
+                  <td class="sayi" data-deger="8.7">%8,7</td>
+                  <td class="sayi" data-deger="111.35">₺111,35</td>
+                </tr>
+                <tr>
+                  <th scope="row">Havale / EFT</th>
+                  <td class="sayi" data-deger="6">6</td>
+                  <td class="sayi" data-deger="2420">₺2.420</td>
+                  <td class="sayi" data-deger="2.6">%2,6</td>
+                  <td class="sayi" data-deger="403.33">₺403,33</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <th scope="row">Toplam</th>
+                  <td class="sayi">760</td>
+                  <td class="sayi">₺94.250</td>
+                  <td class="sayi">%100</td>
+                  <td class="sayi">₺124,01</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <section class="ozellik" id="gider">
+          <div class="metin">
+            <h2>Gider takibi</h2>
+            <p>Kira, tedarikçi, personel ve fatura gibi hazır kategorilerin yanına kendi kategorinizi açabilirsiniz. Örneğin kahve çekirdeği harcamasını tedarikçiden ayırıp ayrıca izleyebilirsiniz.</p>
+            <ul>
+              <li>Her gider ödeme şekliyle birlikte kaydedilir</li>
+              <li>Ay sonunda kategori toplamları hazır</li>
+              <li>İşletmenize özel kategori ekleme</li>
+            </ul>
+          </div>
+          <figure class="ekran">
+            <div class="ekran-cubuk"><span class="adres">patronmobil.net.tr/giderler</span></div>
+            <img src="img/giderler.png" width="1440" height="530" loading="lazy" alt="Giderler ekranı: Kasım ayı kategori toplamları ve son giderler tablosu. Kahve çekirdeği özel kategori olarak eklenmiş.">
+          </figure>
+        </section>
+
+        <section class="ozellik ters" id="cari">
+          <div class="metin">
+            <h2>Cari hesaplar ve risk uyarıları</h2>
+            <p>Veresiye çalıştığınız ofisler ve müşteriler için limit belirlersiniz. Bakiye limiti geçince hesap riskli olarak işaretlenir ve panelde uyarı çıkar. Hesaba özel iskonto da tanımlanabilir.</p>
+
+            <div class="ses-kutusu">
+              <h3>Örnek uyarıyı deneyin</h3>
+              <p>Bu örnekte riskli cari uyarısı kısa bir zil sesiyle geliyor. Sesi aşağıdan dinleyebilir ya da düğmeyle uyarının ekranda nasıl göründüğüne bakabilirsiniz.</p>
+              <audio id="uyari-sesi" controls preload="metadata">
+                <source src="ses/bildirim.mp3" type="audio/mpeg">
+                <source src="ses/bildirim.ogg" type="audio/ogg">
+                Tarayıcınız ses öğesini desteklemiyor. <a href="ses/bildirim.mp3">Ses dosyasını indirin.</a>
+              </audio>
+              <button class="dugme dugme-koyu" type="button" id="uyari-dene">Örnek uyarıyı göster</button>
+            </div>
+          </div>
+          <figure class="ekran">
+            <div class="ekran-cubuk"><span class="adres">patronmobil.net.tr/cari</span></div>
+            <img src="img/cari-hesaplar.png" width="1440" height="640" loading="lazy" alt="Cari hesaplar ekranı: Atlas Mimarlık Ofisi 7.450 TL bakiyeyle 5.000 TL limitini aşmış ve riskli olarak işaretlenmiş, yüzde 5 iskonto tanımlı.">
+          </figure>
+        </section>
+
+        <section class="ozellik" id="arama">
+          <div class="metin">
+            <h2>Tüm modüllerde arama</h2>
+            <p>Bir cari adını, gider açıklamasını ya da işlem notunu tek kutudan ararsınız. Yandaki listede deneyebilirsiniz: “kahve” ya da “atlas” yazın.</p>
+          </div>
+          <div class="arama-demo">
+            <label for="arama-kutusu">Kayıtlarda ara</label>
+            <input type="search" id="arama-kutusu" placeholder="Cari, gider ya da işlem" autocomplete="off">
+            <p class="sonuc" id="arama-sonuc" aria-live="polite">10 kayıt</p>
+            <ul id="arama-listesi">
+              <li><span>Atlas Mimarlık Ofisi</span><span>Cari</span></li>
+              <li><span>Ege Sigorta Acentesi</span><span>Cari</span></li>
+              <li><span>Kampüs Kırtasiye</span><span>Cari</span></li>
+              <li><span>Haftalık kahve, Atlas Mimarlık</span><span>Cari hareketi</span></li>
+              <li><span>Kahve çekirdeği, 10 kg</span><span>Gider</span></li>
+              <li><span>Süt ve krema</span><span>Gider</span></li>
+              <li><span>Kasım kirası</span><span>Gider</span></li>
+              <li><span>Elektrik faturası</span><span>Gider</span></li>
+              <li><span>Masa 6, kredi kartı</span><span>İşlem</span></li>
+              <li><span>Paket servis, nakit</span><span>İşlem</span></li>
+            </ul>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite">
+    <div>
+      <strong>Riskli cari</strong>
+      <p id="bildirim-metni"></p>
+    </div>
+    <button type="button" aria-label="Uyarıyı kapat">×</button>
+  </div>
+
+  <footer class="alt">
+    <div class="kap">
+      <div>
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34">PatronMobil</a>
+        <p>Kafeler ve küçük işletmeler için gelir, gider, kasa ve cari hesap takibi.</p>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="nasil-calisir.html">Nasıl çalışır?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PatronMobil</h2>
+        <ul>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">patronmobil.net.tr</a></li>
+          <li><a href="https://patronmobil.net.tr" target="_blank" rel="noopener">Ücretsiz kayıt</a></li>
+          <li><a href="iletisim.html">Bize yazın</a></li>
+        </ul>
+      </div>
+      <div class="son">
+        <span>© <span data-yil>2026</span> PatronMobil. Tüm hakları saklıdır.</span>
+        <span>Web Programlama II vize projesi, Salih Mert Anarol</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
