@@ -4,6 +4,8 @@ Web Programlama II vize projesi. Salih Mert Anarol
 
 Kendi geliştirdiğim PatronMobil uygulaması (patronmobil.net.tr) için dört sayfalık bir tanıtım sitesi hazırladım. Site sadece HTML, CSS ve JavaScript ile yazıldı, herhangi bir kütüphane ya da framework kullanmadım. `index.html` dosyasını tarayıcıda açmak yeterli.
 
+Canlı adres: https://freddielaturko.github.io/patronmobil-tanitim/
+
 ## Sayfalar
 
 | Dosya | Sayfa | İçerik |
