@@ -1,6 +1,3 @@
-/* PatronMobil tanıtım sitesi - ortak stil dosyası
-   Renkler PatronMobil'in kendi tasarım sisteminden: #0F3D2E (orman) ve #10B981 (zümrüt). */
-
 @font-face {
   font-family: "Bricolage";
   src: url("../fonts/bricolage-grotesque-latin-standard-normal.woff2") format("woff2");
@@ -16,7 +13,6 @@
   font-display: swap;
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+20A0-20C0;
 }
-/* Fiş görünümü için termal yazıcı hissi veren eş aralıklı font */
 @font-face {
   font-family: "Plex Mono";
   src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
@@ -48,7 +44,7 @@
   --orman: #0F3D2E;
   --orman-koyu: #0A2C21;
   --zumrut: #10B981;
-  --zumrut-yazi: #0A7A55;   /* beyaz zeminde okunabilir yeşil */
+  --zumrut-yazi: #0A7A55;   
   --nane: #E6F2EC;
   --zemin: #F7FAF8;
   --murekkep: #0E2219;
@@ -132,7 +128,6 @@ a:hover { color: var(--orman); }
 }
 .atla:focus { top: 12px; }
 
-/* ---------- Üst menü ---------- */
 
 .ust {
   position: sticky;
@@ -217,7 +212,6 @@ a:hover { color: var(--orman); }
 .menu-ac[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
 .menu-ac[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
 
-/* ---------- Düğmeler ---------- */
 
 .dugme {
   display: inline-flex;
@@ -244,7 +238,6 @@ a:hover { color: var(--orman); }
 .dugme-sade:hover { border-color: var(--orman); color: var(--orman); }
 .ust .dugme { padding: 9px 16px; font-size: 0.95rem; }
 
-/* ---------- Anasayfa giriş bölümü ---------- */
 
 .kahraman {
   background: var(--orman);
@@ -267,7 +260,6 @@ a:hover { color: var(--orman); }
 }
 .kahraman .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* Gün sonu fişi: yazıcıdan çıkıyormuş gibi aşağı kayar */
 .yazici {
   justify-self: end;
   width: 100%;
@@ -296,7 +288,6 @@ a:hover { color: var(--orman); }
   position: relative;
   box-shadow: 0 24px 40px -18px rgba(0, 0, 0, 0.55);
   animation: fis-cik 2.4s cubic-bezier(0.3, 0.7, 0.3, 1) 0.4s both;
-  /* alt kenardaki tırtıklı kesik */
   -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 10px) no-repeat,
                 conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 16px 10px repeat-x;
   mask: linear-gradient(#000 0 0) top / 100% calc(100% - 10px) no-repeat,
@@ -315,7 +306,6 @@ a:hover { color: var(--orman); }
 .fis .buyuk { font-size: 1.05rem; }
 .fis .not { color: var(--uyari); }
 
-/* Ekran görüntüsü çerçevesi */
 .ekran {
   margin: 0;
   background: #fff;
@@ -352,7 +342,6 @@ a:hover { color: var(--orman); }
 
 .vitrin { margin-top: -150px; position: relative; }
 
-/* ---------- Genel bölüm aralıkları ---------- */
 
 .bolum { padding: 96px 0; }
 .bolum-nane { background: var(--nane); }
@@ -362,7 +351,6 @@ a:hover { color: var(--orman); }
 .aciklama { color: var(--gri); margin-top: 16px; }
 .giris-metni p { color: var(--gri); font-size: 1.15rem; margin-top: 16px; }
 
-/* Anasayfa: üç soru listesi */
 .sorular {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -379,7 +367,6 @@ a:hover { color: var(--orman); }
 .sorular li:last-child { border-bottom: 1px solid var(--cizgi); }
 .sorular li p { color: var(--gri); margin: 0 0 8px; }
 
-/* Anasayfa: telefon bandı */
 .cep {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -391,7 +378,6 @@ a:hover { color: var(--orman); }
 .cep li { margin-bottom: 6px; }
 .cep li::marker { color: var(--zumrut); }
 
-/* Anasayfa: tanıtım videosu yönlendirmesi */
 .izle {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
@@ -424,7 +410,6 @@ a:hover { color: var(--orman); }
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
-/* ---------- Alt sayfa başlığı ---------- */
 
 .sayfa-basi {
   background: var(--orman);
@@ -452,7 +437,6 @@ a:hover { color: var(--orman); }
 }
 .sayfa-ici a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
 
-/* ---------- Özellikler ---------- */
 
 .ozellik {
   display: grid;
@@ -469,7 +453,6 @@ a:hover { color: var(--orman); }
 .ozellik .metin li::marker { color: var(--zumrut); }
 .ozellik + .ozellik { margin-top: 112px; }
 
-/* ---------- Tablolar ---------- */
 
 .tablo-kutu {
   background: #fff;
@@ -507,7 +490,6 @@ a:hover { color: var(--orman); }
 .tablo tfoot td, .tablo tfoot th { font-weight: 700; border-bottom: 0; background: #F3F8F5; }
 .tablo .sayi { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-/* Sıralanabilir başlıklar */
 .tablo th button {
   font: inherit;
   color: inherit;
@@ -530,11 +512,9 @@ a:hover { color: var(--orman); }
 .tablo th[aria-sort="descending"] button::after { border-top-color: var(--orman); }
 .tablo th.sayi button { flex-direction: row-reverse; }
 
-/* Karşılaştırma tablosunda PatronMobil sütunu öne çıksın */
 .tablo .vurgu { background: #F0F8F4; }
 .tablo thead .vurgu { background: var(--orman); color: #fff; }
 
-/* ---------- Ses kutusu ve bildirim ---------- */
 
 .ses-kutusu {
   margin-top: 28px;
@@ -580,7 +560,6 @@ a:hover { color: var(--orman); }
   padding: 2px 4px;
 }
 
-/* ---------- Arama denemesi ---------- */
 
 .arama-demo {
   background: #fff;
@@ -610,7 +589,6 @@ a:hover { color: var(--orman); }
 .arama-demo .sonuc { margin: 12px 0 0; font-size: 0.9rem; color: var(--gri); }
 .arama-demo mark { background: #C9F0DE; color: inherit; border-radius: 3px; padding: 0 1px; }
 
-/* ---------- Nasıl çalışır ---------- */
 
 .adimlar {
   list-style: none;
@@ -667,7 +645,6 @@ a:hover { color: var(--orman); }
   font-weight: 600;
 }
 
-/* Sıkça sorulanlar: details/summary ile akordeon */
 .sss { max-width: 820px; }
 .sss details { border-bottom: 1px solid var(--cizgi); }
 .sss details:first-of-type { border-top: 1px solid var(--cizgi); }
@@ -694,7 +671,6 @@ a:hover { color: var(--orman); }
 .sss details[open] summary::after { transform: rotate(45deg); }
 .sss details p { color: var(--gri); padding-bottom: 22px; margin: 0; }
 
-/* ---------- İletişim ---------- */
 
 .iletisim {
   display: grid;
@@ -788,7 +764,6 @@ a:hover { color: var(--orman); }
 }
 .harita iframe { width: 100%; height: 320px; border: 0; }
 
-/* ---------- Alt bilgi ---------- */
 
 .alt {
   background: var(--orman-koyu);
@@ -816,7 +791,6 @@ a:hover { color: var(--orman); }
   font-size: 0.88rem;
 }
 
-/* ---------- Duyarlı düzen ---------- */
 
 @media (max-width: 960px) {
   .menu-ac { display: block; }

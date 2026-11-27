@@ -1,6 +1,3 @@
-// PatronMobil tanıtım sitesi - dört sayfanın ortak script dosyası.
-// Her fonksiyon önce ilgili öğe sayfada var mı diye bakıyor, böylece tek dosyayı her sayfaya ekleyebiliyorum.
-
 document.addEventListener("DOMContentLoaded", () => {
   mobilMenu();
   yiliGuncelle();
@@ -11,7 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
   iletisimFormu();
 });
 
-// Dar ekranlarda menüyü açıp kapatan düğme
 function mobilMenu() {
   const dugme = document.querySelector(".menu-ac");
   const menu = document.getElementById("ana-menu");
@@ -34,7 +30,6 @@ function mobilMenu() {
     }
   });
 
-  // Ekran genişleyince menü açık kalmasın
   window.matchMedia("(min-width: 961px)").addEventListener("change", (e) => {
     if (e.matches) ayarla(false);
   });
@@ -46,8 +41,6 @@ function yiliGuncelle() {
   });
 }
 
-// data-siralanabilir olan tablolarda, data-tur verilmiş başlıklara tıklayınca satırları sıralıyorum.
-// Sayısal hücrelerde ekrandaki "₺54.680" yerine data-deger içindeki ham sayıyı kullanıyorum.
 function tablolariSiralanabilirYap() {
   document.querySelectorAll("table[data-siralanabilir]").forEach((tablo) => {
     const basliklar = Array.from(tablo.querySelectorAll("thead th"));
@@ -64,7 +57,6 @@ function tablolariSiralanabilirYap() {
       th.appendChild(dugme);
 
       dugme.addEventListener("click", () => {
-        // Sayılarda ilk tıklamada büyükten küçüğe, metinde A'dan Z'ye
         const ilkYon = tur === "sayi" ? "descending" : "ascending";
         const tersYon = ilkYon === "ascending" ? "descending" : "ascending";
         const yon = th.getAttribute("aria-sort") === ilkYon ? tersYon : ilkYon;
@@ -90,7 +82,6 @@ function hucreDegeri(hucre, tur) {
   return tur === "sayi" ? parseFloat(ham) : ham;
 }
 
-// Özellikler sayfasındaki "örnek uyarı": sesi çalıp sağ altta bir bildirim gösteriyor
 function uyariDenemesi() {
   const dugme = document.getElementById("uyari-dene");
   const ses = document.getElementById("uyari-sesi");
@@ -107,7 +98,6 @@ function uyariDenemesi() {
 
   dugme.addEventListener("click", () => {
     ses.currentTime = 0;
-    // Tarayıcı sesi engellerse bildirim yine de görünsün
     ses.play().catch(() => {});
 
     metin.textContent = "Atlas Mimarlık Ofisi limitini aştı: ₺7.450 bakiye, ₺5.000 limit.";
@@ -120,8 +110,6 @@ function uyariDenemesi() {
   kutu.querySelector("button").addEventListener("click", kapat);
 }
 
-// Arama denemesi: yazdıkça listeyi süzüyor ve eşleşen kısmı <mark> ile işaretliyor.
-// Türkçe büyük-küçük harf için toLocaleLowerCase("tr") kullanıyorum, yoksa "İ" ve "I" doğru eşleşmiyor.
 function aramaDenemesi() {
   const kutu = document.getElementById("arama-kutusu");
   const liste = document.getElementById("arama-listesi");
@@ -145,7 +133,6 @@ function aramaDenemesi() {
       const ad = li.dataset.ad;
       const hedef = li.firstElementChild;
       const yer = kucult(ad).indexOf(aranan);
-      // "gider" ya da "cari" yazınca o türdeki kayıtların hepsi gelsin
       const turEslesti = kucult(li.dataset.tur).includes(aranan);
       const eslesti = aranan === "" || yer !== -1 || turEslesti;
 
@@ -171,7 +158,6 @@ function aramaDenemesi() {
   });
 }
 
-// Sık sorulan sorularda aynı anda tek cevap açık kalsın
 function sssAkordeon() {
   const sorular = document.querySelectorAll(".sss details");
   sorular.forEach((soru) => {
@@ -184,7 +170,6 @@ function sssAkordeon() {
   });
 }
 
-// İletişim formu: alan kontrolü, karakter sayacı ve gönderim sonrası özet
 function iletisimFormu() {
   const form = document.getElementById("iletisim-formu");
   if (!form) return;
@@ -199,7 +184,6 @@ function iletisimFormu() {
   };
   mesaj.addEventListener("input", sayaciGuncelle);
 
-  // Her alan için hata mesajını döndüren kurallar. Boş metin dönerse alan geçerli.
   const kurallar = {
     adSoyad: (alan) =>
       alan.value.trim().length < 3 ? "Adınızı ve soyadınızı yazın." : "",
@@ -239,8 +223,6 @@ function iletisimFormu() {
     });
   };
 
-  // Hata bir kez gösterildiyse kullanıcı düzelttikçe anında kalksın.
-  // Metin alanlarını ayrıca alandan çıkınca da kontrol ediyorum.
   Object.keys(kurallar).forEach((ad) => {
     const alan = form.elements[ad];
     const olay = alan.type === "checkbox" || alan.tagName === "SELECT" ? "change" : "input";
@@ -294,7 +276,6 @@ function iletisimFormu() {
 
   form.addEventListener("reset", () => {
     hatalariTemizle();
-    // reset olayı alanlar temizlenmeden önce çalışıyor, sayacı bir sonraki adımda güncelliyorum
     setTimeout(sayaciGuncelle, 0);
   });
 
